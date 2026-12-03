@@ -1,0 +1,8 @@
+python=3.15.1
+os=Windows
+in_venv=yes
+venv_dir=.venv
+python-dotenv=1.2.4
+pytest=9.2.0
+student_id=69114540426
+api_key_set=yes
